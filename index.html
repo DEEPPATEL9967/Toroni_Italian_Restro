@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Toroni | Luxury Italian Dining Ahmedabad</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">TORONI</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <button id="themeToggle">🌙</button>
+        </nav>
+        <div class="mobile-menu">&#9776;</div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade">Authentic Italian Fine Dining</h1>
+            <p class="fade">Experience elegance in the heart of Ahmedabad</p>
+
+            <div class="reservation-box">
+                <button onclick="openReservationForm()" class="animated-btn">Reserve Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form Modal -->
+    <div id="reservationModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeReservationForm()">&times;</span>
+            <h3>Reserve Your Table</h3>
+            <input type="text" id="resName" placeholder="Your Name" />
+            <input type="email" id="resEmail" placeholder="Your Email" />
+            <input type="tel" id="resPhone" placeholder="Your Phone Number" />
+            <select id="resTableCount">
+                <option value="">Select Tables</option>
+                <option value="1">1 Table</option>
+                <option value="2">2 Tables</option>
+                <option value="3">3 Tables</option>
+                <option value="4">4 Tables</option>
+                <option value="5">5+ Tables</option>
+            </select>
+            <button onclick="submitReservation()">Submit Reservation</button>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2>About Toroni</h2>
+        <p>
+            Toroni blends authentic Italian flavors with a luxurious ambiance.
+            From handcrafted pasta to curated wines, every experience is designed
+            for sophistication and comfort.
+        </p>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="section dark">
+        <h2>Signature Dishes</h2>
+        <div class="menu-items">
+            <div class="card">Truffle Mushroom Risotto</div>
+            <div class="card">Margherita Pizza</div>
+            <div class="card">Penne Alfredo</div>
+            <div class="card">Classic Tiramisu</div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="https://images.pexels.com/photos/67468/pexels-photo-67468.jpeg" />
+            <img src="https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg" />
+            <img src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg" />
+            <img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg" />
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section dark">
+        <h2>Contact</h2>
+        <p>Ambli Road, Ahmedabad</p>
+        <p>Open: 12 PM – 11 PM</p>
+        <p>Phone: +91 9328035827</p>
+    </section>
+
+    <footer>
+        © 2026 Toroni Ahmedabad | Premium Italian Dining
+    </footer>
+
+    <!-- Back to top -->
+    <div id="backTop" onclick="scrollToTop()">⬆️</div>
+
+    <!-- CHATBOT -->
+    <div class="chatbot-container">
+        <div class="chat-header" onclick="toggleChat()">AI Concierge</div>
+        <div class="chat-body" id="chatBody">
+            <div class="messages" id="messages"></div>
+            <input type="text" id="userInput" placeholder="Ask about menu, tables..." onkeypress="handleKey(event)">
+        </div>
+    </div>
+
+</body>
+
+</html>
